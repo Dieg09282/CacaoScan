@@ -1,6 +1,7 @@
 import os
 import random
-from flask import Flask, render_template, request, jsonify
+from flask import Flask, render_template, jsonify, request, send_from_directory
+
 
 app = Flask(__name__, template_folder='.', static_folder='.', static_url_path='')
 

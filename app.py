@@ -2,7 +2,8 @@ import os
 import random
 from flask import Flask, render_template, request, jsonify
 
-app = Flask(__name__)
+app = Flask(__name__, template_folder='.', static_folder='.', static_url_path='')
+
 
 # Estructuras Dinamicas Pilas y Colas
 class ColaProcesamiento:

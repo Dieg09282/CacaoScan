@@ -1,6 +1,7 @@
 import os
 import random
 from flask import Flask, render_template, jsonify, request, send_from_directory
+app = Flask(__name__, template_folder='.', static_folder='.', static_url_path='')
 @app.route('/style.css')
 @app.route('/static/style.css')
 def servir_css():
@@ -10,9 +11,9 @@ def servir_css():
     @app.route('/static/main.js')
     def servir_js():
         return send_from_directory('.', 'main.js')
-        
 
-app = Flask(__name__, template_folder='.', static_folder='.', static_url_path='')
+
+
 
 
 # Estructuras Dinamicas Pilas y Colas
